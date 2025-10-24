@@ -1,15 +1,67 @@
+<h1 align="center">HackerRank Solutions</h1>
+
+<p align="center">
+    <a href="https://www.hackerrank.com/ngtheanh_dev">
+        <img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?logo=hackerrank&logoColor=white" alt="HackerRank Profile">
+    </a>
+    <a href="https://github.com/ngtheanhdev/hacker-rank-solutions">
+        <img src="https://img.shields.io/badge/Language-Java%208-orange?logo=java" alt="Java 8">
+    </a>
+    <a href="LICENSE">
+        <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License">
+    </a>
+</p>
+
 <p align="center">
     <a href="https://www.hackerrank.com/ngtheanh_dev">
         <img src="./img/my_badges.png" alt="my badge">
     </a>
 </p>
 
+## About
+
+This repository contains my solutions to HackerRank problems, implemented in Java 8. It covers various domains including algorithms, data structures, and Java-specific challenges. Each solution includes the problem statement PDF and the corresponding Java implementation.
+
+## Table of Contents
+
 - [30 Days of Code](#30-days-of-code)
 - [Java](#java)
 - [Data Structures](#data-structures)
 - [Algorithms](#algorithms)
+- [How to Use](#how-to-use)
+- [Structure](#structure)
+- [Contributing](#contributing)
+- [License](#license)
 
-All problems resolved by Java 8
+## How to Use
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/ngtheanhdev/hacker-rank-solutions.git
+   ```
+
+2. Navigate to the specific problem directory you're interested in
+
+3. Each problem folder contains:
+   - `Solution.java` - The Java solution
+   - `*.pdf` - Problem statement in English
+
+4. Compile and run any solution:
+   ```bash
+   javac Solution.java
+   java Solution
+   ```
+
+## Structure
+
+```
+hacker-rank-solutions/
+├── 30_Days_of_Code/     # 30-day coding challenge solutions
+├── Java/                # Java domain challenges
+├── Data_Structures/     # Data structure implementations
+├── Algorithms/          # Algorithm problems
+└── img/                 # Images and badges
+```
 
 # 30 Days of Code
 
@@ -690,3 +742,34 @@ All problems resolved by Java 8
 |            [Debugging](https://www.hackerrank.com/domains/algorithms?filters%5Bsubdomains%5D%5B%5D=algo-debugging)             |                                   [XOR Strings]()                                    |                                           []()                                           |       |                                             [Problem Statement](Algorithms/14.%20Debugging//.pdf)                                              |               [Solution.java](Algorithms/14.%20Debugging//Solution.java)               |
 |            [Debugging](https://www.hackerrank.com/domains/algorithms?filters%5Bsubdomains%5D%5B%5D=algo-debugging)             |                                 [Zig Zag Sequence]()                                 |                                           []()                                           |       |                                             [Problem Statement](Algorithms/14.%20Debugging//.pdf)                                              |               [Solution.java](Algorithms/14.%20Debugging//Solution.java)               |
 |            [Debugging](https://www.hackerrank.com/domains/algorithms?filters%5Bsubdomains%5D%5B%5D=algo-debugging)             |                                   [Smart Number]()                                   |                                           []()                                           |       |                                             [Problem Statement](Algorithms/14.%20Debugging//.pdf)                                              |               [Solution.java](Algorithms/14.%20Debugging//Solution.java)               |
+
+---
+
+## Contributing
+
+Contributions are welcome! If you'd like to contribute:
+
+1. Fork the repository
+2. Create a new branch (`git checkout -b feature/your-feature`)
+3. Make your changes
+4. Commit your changes (`git commit -am 'Add some feature'`)
+5. Push to the branch (`git push origin feature/your-feature`)
+6. Create a Pull Request
+
+Please ensure your code follows the existing style and includes appropriate documentation.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Author
+
+**Nguyen The Anh**
+- HackerRank: [@ngtheanh_dev](https://www.hackerrank.com/ngtheanh_dev)
+- GitHub: [@ngtheanhdev](https://github.com/ngtheanhdev)
+
+---
+
+<p align="center">
+Made with ☕ and Java
+</p>
